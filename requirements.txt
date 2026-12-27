@@ -1,0 +1,6 @@
+streamlit
+gymnasium
+stable-baselines3
+torch
+pandas
+numpy
